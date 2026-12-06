@@ -12,3 +12,6 @@ __pycache__/
 !examples/**/*.mp4
 !examples/**/*.webm
 !projects/*/final/*
+
+# записи экрана и рабочие файлы проекта
+projects/*/footage/
