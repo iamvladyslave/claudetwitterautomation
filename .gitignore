@@ -1,0 +1,14 @@
+node_modules
+out/
+*.bak
+.DS_Store
+__pycache__/
+# рабочие медиа остаются локально; в git идут только примеры и одобренное
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+!examples/**/*.mp4
+!examples/**/*.webm
+!projects/*/final/*
