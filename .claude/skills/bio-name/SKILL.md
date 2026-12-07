@@ -5,7 +5,7 @@ description: Имя аккаунта, @хендл и био для X-аккау�
 
 # bio-name
 
-Открыть: `rules/profile.md`, `rules/slop.md`, `projects/<slug>/facts.md`, `examples/names-handles/` и `examples/bios/` (все `STYLE.md` и карточки нужного стиля).
+Открыть: `rules/posts-rules.md`, `rules/profile.md`, `rules/slop.md`, `projects/<slug>/facts.md`, `examples/names-handles/` и `examples/bios/` (все `STYLE.md` и карточки нужного стиля).
 
 ## Имя и хендл (показываются парой)
 Ограничения X: хендл до 15 знаков, только латиница, цифры и `_`; имя до 50 знаков.
